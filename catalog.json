@@ -6196,6 +6196,99 @@
   "thumb": "thumbs/ui-mockups__ui-operations-security.jpg"
  },
  {
+  "file": "ui-mockups/ui-security-chat-agents.jpg",
+  "category": "ui-mockups",
+  "id": "ui-security-chat-agents",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "tags": [
+   "agents",
+   "ai-agents",
+   "audit",
+   "chat",
+   "incident",
+   "security"
+  ],
+  "thumb": "thumbs/ui-mockups__ui-security-chat-agents.jpg",
+  "prompt": "Realistic high-resolution desktop web app screenshot of an enterprise AI security assistant chat, 16:9. Warm ivory #FFF7E9 background, deep maroon #800D35 left sidebar with simple line icons and NO logo, NO brand name. A user bubble reads \"What did our AI agents do today?\". The assistant replies with an interactive card: a list of six AI agents each with a status pill (\"Healthy\" in olive, one \"Paused\" in maroon), and a small vertical incident timeline showing \"Hidden instruction detected\", \"Action blocked\", \"Agent paused\", \"Owner notified\", with buttons \"Resume agent\" and \"View audit trail\". Clean modern UI, rounded cards, soft shadows, sans-serif type, palette terracotta #C85F44, orange #F7781D, beige #EAD9C2. No people, no robots, no blue or purple, no logos.",
+  "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
+  "file": "ui-mockups/ui-security-chat-fix.jpg",
+  "category": "ui-mockups",
+  "id": "ui-security-chat-fix",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "tags": [
+   "approval",
+   "chat",
+   "code-fix",
+   "fix",
+   "security",
+   "self-healing"
+  ],
+  "thumb": "thumbs/ui-mockups__ui-security-chat-fix.jpg",
+  "prompt": "Realistic high-resolution desktop web app screenshot of an enterprise AI security assistant chat, 16:9. Warm ivory #FFF7E9 background, deep maroon #800D35 left sidebar with simple line icons and NO logo, NO brand name. The assistant shows an interactive card titled \"Proposed fix: unsafe query in orders service\". The card contains a short code diff with removed lines tinted maroon and added lines tinted olive green, a row of three status chips \"Flaw proven in sandbox\", \"All tests passed\", \"No regressions\", and two buttons \"Approve and merge\" (maroon) and \"Request changes\" (outlined). A small note under it reads \"Nothing merges without your approval\". Clean modern UI, rounded cards, soft shadows, sans-serif type, palette terracotta #C85F44, orange #F7781D, beige #EAD9C2. No people, no blue or purple, no logos.",
+  "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
+  "file": "ui-mockups/ui-security-chat-release.jpg",
+  "category": "ui-mockups",
+  "id": "ui-security-chat-release",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "tags": [
+   "a2ui",
+   "chat",
+   "findings",
+   "gates",
+   "release",
+   "security"
+  ],
+  "thumb": "thumbs/ui-mockups__ui-security-chat-release.jpg",
+  "prompt": "Realistic high-resolution desktop web app screenshot of an enterprise AI security assistant chat, 16:9. Warm ivory #FFF7E9 background, deep maroon #800D35 left sidebar with a few simple line icons and NO logo, NO brand name, NO product name. At the top a user chat bubble reads \"Are we safe to ship Friday's release?\". Below it the assistant replies with a rich interactive card: a release readiness checklist of six steps named Commit, Build, Package, Review, Staging, Deploy, five with olive green check marks and the last with an amber warning \"1 critical finding\", a small horizontal bar chart of open findings by severity (Critical, High, Medium), and two buttons \"Review fix\" and \"Approve\". Clean modern UI, rounded cards, soft shadows, sans-serif type, accent colours terracotta #C85F44, sunset orange #F7781D, beige #EAD9C2, olive #76775A. No people, no blue or purple, no logos.",
+  "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
+  "file": "ui-mockups/ui-security-chat-report.jpg",
+  "category": "ui-mockups",
+  "id": "ui-security-chat-report",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "tags": [
+   "chat",
+   "dashboard",
+   "posture",
+   "report",
+   "security"
+  ],
+  "thumb": "thumbs/ui-mockups__ui-security-chat-report.jpg",
+  "prompt": "Realistic high-resolution desktop web app screenshot of an enterprise AI security assistant chat, 16:9. Warm ivory #FFF7E9 background, deep maroon #800D35 left sidebar with simple line icons and NO logo, NO brand name. A user bubble reads \"Send me this week's security report\". The assistant replies with a rich report card: a large circular posture score gauge, a line chart of open critical findings trending down over eight weeks, three KPI tiles labelled \"Fixes merged\", \"Time to fix\", \"Releases blocked\", a short three-bullet summary, and buttons \"Download PDF\" and \"Share with leadership\". Clean modern UI, rounded cards, soft shadows, sans-serif type, palette maroon, terracotta #C85F44, sunset orange #F7781D, beige #EAD9C2, olive #76775A. No people, no blue or purple, no logos.",
+  "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
+  "file": "ui-mockups/ui-security-cockpit.jpg",
+  "category": "ui-mockups",
+  "id": "ui-security-cockpit",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "tags": [
+   "chat",
+   "cockpit",
+   "dashboard",
+   "posture",
+   "security"
+  ],
+  "thumb": "thumbs/ui-mockups__ui-security-cockpit.jpg",
+  "prompt": "Realistic high-resolution desktop web app screenshot, 16:9, of a single security command dashboard combined with an AI chat. Left third: a chat panel where a user asks \"What needs my attention today?\" and the assistant answers in short lines. Right two thirds: a grid of dashboard tiles: a large posture score ring, release gates status row with check marks, open findings by severity bar chart, a list \"Fixes awaiting approval\" with Approve buttons, cloud and identity posture tile, AI agents status tile, and security alerts triaged tile. Warm ivory #FFF7E9 background, deep maroon #800D35 header bar, accents terracotta #C85F44, sunset orange #F7781D, beige #EAD9C2, olive #76775A. NO logo, NO brand name, NO product name anywhere. Clean modern UI, rounded cards, soft shadows, sans-serif type. No people, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
   "id": "ui-widget-library",
   "category": "ui-mockups",
   "source": "codex-reused",
