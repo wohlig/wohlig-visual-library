@@ -611,6 +611,32 @@
   "thumb": "thumbs/heroes__linkedin-cover-banner-background-exact-266.jpg"
  },
  {
+  "file": "heroes/map-one-morning-chai-table.jpg",
+  "prompt": "Wide 16:9. The left 45 percent is plain, empty deep maroon #800D35 handmade paper for text. On the right: a low carved wooden papercraft table at dawn seen from slightly above, with an unrolled ivory paper map on it showing a single winding dotted path from a small paper-cut sunrise to a small brass bell, a brass compass, a pencil and two small clay chai cups side by side, a few marigolds, all inside a terracotta paper-cut arched alcove with a warm sunrise glow behind. Mood: two parties planning one morning together. Earthy palette only: maroon #800D35, terracotta #C85F44, sunset orange #F7781D, ivory #FFF7E9, beige #EAD9C2, olive #76775A. Premium tactile papercraft and clay diorama, layered handmade paper texture, warm golden light, soft shadows. No people, no hands, no text, no letters, no numbers, no logos, no robots, no neon, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "bell",
+   "chai",
+   "compass",
+   "dark",
+   "map",
+   "maroon",
+   "morning",
+   "next",
+   "one",
+   "path",
+   "step",
+   "table",
+   "together"
+  ],
+  "category": "heroes",
+  "id": "map-one-morning-chai-table",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/heroes__map-one-morning-chai-table.jpg"
+ },
+ {
   "id": "maroon-orange-arc",
   "category": "heroes",
   "source": "codex-reused",
@@ -659,6 +685,30 @@
    "sunset"
   ],
   "thumb": "thumbs/heroes__nested-arch-sunset.jpg"
+ },
+ {
+  "file": "heroes/open-doors-sealed-ledger-bell.jpg",
+  "prompt": "Wide 16:9. The left 45 percent is plain, empty deep maroon #800D35 handmade paper for text. On the right: a grand ornate paper-cut arched doorway with doors open onto a radiant sunrise over layered hills; in the foreground on a carved ledge, an open ivory ledger with a fresh maroon wax seal pressed on the page and a brass seal stamp beside it, and above the ledger a polished brass bell hanging still. Marigolds and an ivory flower at the base. Mood: proven, complete, confident. Earthy palette only: maroon #800D35, terracotta #C85F44, sunset orange #F7781D, ivory #FFF7E9, beige #EAD9C2, olive #76775A. Premium tactile papercraft and clay diorama, layered handmade paper texture, warm golden light, soft shadows. No people, no hands, no text, no letters, no numbers, no logos, no robots, no neon, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "bell",
+   "closing",
+   "dark",
+   "doors",
+   "ledger",
+   "maroon",
+   "open",
+   "proven",
+   "seal",
+   "sealed",
+   "sunrise"
+  ],
+  "category": "heroes",
+  "id": "open-doors-sealed-ledger-bell",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/heroes__open-doors-sealed-ledger-bell.jpg"
  },
  {
   "id": "orange-flower-glow",
