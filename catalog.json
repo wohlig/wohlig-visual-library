@@ -1,5 +1,27 @@
 [
  {
+  "file": "heroes/agentic-broking-opening-bell-cover.jpg",
+  "prompt": "Wide 16:9 premium tactile papercraft and clay diorama for a presentation cover. On the right 55 percent: an ornate brass Indian temple bell hanging inside a tall layered paper-cut arched doorway in maroon, terracotta and olive, a warm sunrise glowing through the arch behind it, a neat stack of ivory paper ledgers on a carved step below with one glowing clay diya and a few orange marigolds. The left 45 percent is a calm, plain warm ivory and beige handmade paper wall, empty, for a headline. Warm golden dawn light. Earthy palette only, no text, no logos, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "agentic",
+   "arch",
+   "bell",
+   "broking",
+   "cover",
+   "diya",
+   "ledgers",
+   "opening",
+   "sunrise"
+  ],
+  "category": "heroes",
+  "id": "agentic-broking-opening-bell-cover",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/heroes__agentic-broking-opening-bell-cover.jpg"
+ },
+ {
   "id": "arcade-banner",
   "category": "heroes",
   "source": "codex-reused",
@@ -921,6 +943,28 @@
   "thumb": "thumbs/heroes__sunrise-window-arch.jpg"
  },
  {
+  "file": "heroes/ten-suns-rising-hills.jpg",
+  "prompt": "Ultra-wide panoramic premium papercraft landscape: ten small layered paper-cut suns rising one after another in a gentle arc from left to right over rolling layered terracotta, olive and sand paper hills, each sun slightly higher and brighter than the last, the tenth sun the brightest and largest, a winding ivory paper path running beneath them. Warm golden morning light, handmade paper texture, soft shadows. The top half is calm pale ivory sky for text. Earthy palette only: maroon #800D35, terracotta #C85F44, sunset orange #F7781D, ivory #FFF7E9, beige #EAD9C2, olive #76775A. No text, no letters, no numbers, no logos, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "hills",
+   "panoramic",
+   "path",
+   "pilot",
+   "progress",
+   "rising",
+   "sunrise",
+   "suns",
+   "ten"
+  ],
+  "category": "heroes",
+  "id": "ten-suns-rising-hills",
+  "width": 2172,
+  "height": 724,
+  "transparent": false,
+  "thumb": "thumbs/heroes__ten-suns-rising-hills.jpg"
+ },
+ {
   "id": "three-glowing-arched-doorways-side-596",
   "category": "heroes",
   "source": "codex-reused",
@@ -1333,6 +1377,30 @@
    "wohlig"
   ],
   "thumb": "thumbs/illustrations__editorial-illustration-wohlig-earthy-palette-530.jpg"
+ },
+ {
+  "file": "illustrations/eight-diyas-three-lit.jpg",
+  "prompt": "Wide 16:9 premium papercraft and clay still life: a row of exactly eight small terracotta clay diya oil lamps on a long carved maroon paper ledge, the three on the left lit with warm golden flames glowing softly, the five on the right unlit but polished and ready, behind them a soft layered paper-cut sunrise in orange and ivory. Warm, hopeful, cinematic light. The bottom 40 percent of the image is a calm plain ivory paper surface. Earthy palette only: maroon, terracotta, sunset orange, ivory, beige, olive. No text, no letters, no numbers, no logos, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "diya",
+   "diyas",
+   "eight",
+   "lamps",
+   "lit",
+   "live",
+   "progress",
+   "rollout",
+   "status",
+   "sunrise",
+   "three"
+  ],
+  "category": "illustrations",
+  "id": "eight-diyas-three-lit",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/illustrations__eight-diyas-three-lit.jpg"
  },
  {
   "id": "envelope-search-database",
@@ -2341,6 +2409,27 @@
   "thumb": "thumbs/illustrations__six-beautiful-leather-bound-portfolios-580.jpg"
  },
  {
+  "file": "illustrations/stale-file-magnifier-maroon.jpg",
+  "prompt": "Wide 16:9 premium tactile papercraft and clay diorama on a deep maroon #800D35 backdrop. On the right half: a neat row of six upright ivory paper document folders, each with a small glowing warm orange lamp bead on top, and one seventh folder pulled slightly forward that is yellowed, dog-eared and curling, with an old torn paper calendar leaf tucked behind it and a brass magnifying glass leaning against it. Dramatic warm side light, soft shadows. The left 50 percent is calm empty deep maroon space for text. Earthy palette only: maroon #800D35, terracotta #C85F44, sunset orange #F7781D, ivory #FFF7E9, beige #EAD9C2, olive #76775A. No text, no letters, no numbers, no logos, no robots, no neon, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "audit",
+   "broking",
+   "check",
+   "dark",
+   "file",
+   "magnifier",
+   "maroon",
+   "stale"
+  ],
+  "category": "illustrations",
+  "id": "stale-file-magnifier-maroon",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/illustrations__stale-file-magnifier-maroon.jpg"
+ },
+ {
   "id": "still-life-old-fountain-pen-196",
   "category": "illustrations",
   "source": "codex-reused",
@@ -2427,6 +2516,27 @@
    "three"
   ],
   "thumb": "thumbs/illustrations__three-elegant-cut-buildings-side-584.jpg"
+ },
+ {
+  "file": "illustrations/three-niches-gear-files-key.jpg",
+  "prompt": "Wide 16:9 premium tactile papercraft diorama on a warm sand #F4E8D6 background: three tall layered paper-cut arched niches side by side in maroon, terracotta and olive. Inside the first niche a turning brass gear; inside the second a neat stack of ivory paper files tied with a terracotta ribbon and a small brass date stamp; inside the third an ornate Indian brass key in a brass lock. Warm golden daylight, soft shadows, handmade paper texture. Keep the top 30 percent of the image plain sand for a headline. Earthy palette only, no text, no letters, no numbers, no logos, no robots, no neon, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "arches",
+   "comparison",
+   "files",
+   "gear",
+   "key",
+   "lock",
+   "niches",
+   "three"
+  ],
+  "category": "illustrations",
+  "id": "three-niches-gear-files-key",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/illustrations__three-niches-gear-files-key.jpg"
  },
  {
   "id": "torn-paper-scraps",
@@ -2833,6 +2943,27 @@
    "wash"
   ],
   "thumb": "thumbs/backgrounds__orange-sunset-wash.jpg"
+ },
+ {
+  "file": "backgrounds/paper-desk-pen-bell-marigolds.jpg",
+  "prompt": "Wide 16:9 top-down view of a warm handmade-paper writing desk surface in beige #EAD9C2 and ivory, with a brass fountain pen and a small brass bell at the right edge, a few orange marigolds and a folded maroon cloth in the bottom right corner, a terracotta clay cup at the top right. The whole centre and left 75 percent is empty plain textured paper surface for content to be placed on top. Soft warm daylight, gentle shadows, premium papercraft style. Earthy palette only, no text, no letters, no logos, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "background",
+   "bell",
+   "desk",
+   "marigold",
+   "marigolds",
+   "paper",
+   "pen",
+   "topdown"
+  ],
+  "category": "backgrounds",
+  "id": "paper-desk-pen-bell-marigolds",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/backgrounds__paper-desk-pen-bell-marigolds.jpg"
  },
  {
   "id": "paper-waves-olive",
@@ -6182,6 +6313,48 @@
   "thumb": "thumbs/ui-mockups__ui-model-routing.jpg"
  },
  {
+  "file": "ui-mockups/ui-opening-readiness-dashboard.jpg",
+  "prompt": "Realistic desktop web-app screenshot, 16:9, of an operations readiness dashboard called \"wohlig\" (logo text reads wohlig in the top left of a deep maroon #800D35 left sidebar). Warm ivory #FFF7E9 main area. Top: a large status banner in maroon reading \"NO PASS ISSUED\". Below: a clean table titled \"File manifest\" with six rows, five rows showing a small olive green \"PASS\" pill and one row highlighted with a maroon \"FAIL\" pill and the text \"dated T-1\". To the right a card \"Required logins\" with orange \"UNVERIFIED\" pills, and a card \"Startup sequence\" with a vertical step list where the first step is ticked and the rest are greyed. Clean modern UI, Lato-like sans font, soft shadows, rounded cards, earthy palette only (maroon, terracotta, orange, ivory, beige, olive), no blue, no purple, plain flat UI, legible short labels only. (Edited: invented side menu cropped off; the first startup step changed from a tick to a cross so it matches the failed file.)",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "broking",
+   "dashboard",
+   "fail",
+   "illustrative",
+   "manifest",
+   "opening",
+   "pass",
+   "readiness",
+   "unverified"
+  ],
+  "category": "ui-mockups",
+  "id": "ui-opening-readiness-dashboard",
+  "width": 1382,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/ui-mockups__ui-opening-readiness-dashboard.jpg"
+ },
+ {
+  "file": "ui-mockups/ui-opening-readiness-phone-alert.jpg",
+  "prompt": "A realistic smartphone mockup on a warm beige paper surface with soft daylight and a leaf shadow, portrait 2:3. Screen: maroon header reading wohlig, a card Opening readiness with a maroon NO PASS pill, a row with a maroon cross and Contract file dated T-1, a row with an orange question mark and Logins unverified, buttons View evidence (maroon) and Call IT lead (outline). Ivory background, earthy palette, no green ticks, no blue or purple.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "alert",
+   "broking",
+   "illustrative",
+   "mobile",
+   "opening",
+   "phone",
+   "readiness"
+  ],
+  "category": "ui-mockups",
+  "id": "ui-opening-readiness-phone-alert",
+  "width": 1024,
+  "height": 1536,
+  "transparent": false,
+  "thumb": "thumbs/ui-mockups__ui-opening-readiness-phone-alert.jpg"
+ },
+ {
   "id": "ui-operations-security",
   "category": "ui-mockups",
   "source": "codex-reused",
@@ -6287,6 +6460,27 @@
   "thumb": "thumbs/ui-mockups__ui-security-cockpit.jpg",
   "prompt": "Realistic high-resolution desktop web app screenshot, 16:9, of a single security command dashboard combined with an AI chat. Left third: a chat panel where a user asks \"What needs my attention today?\" and the assistant answers in short lines. Right two thirds: a grid of dashboard tiles: a large posture score ring, release gates status row with check marks, open findings by severity bar chart, a list \"Fixes awaiting approval\" with Approve buttons, cloud and identity posture tile, AI agents status tile, and security alerts triaged tile. Warm ivory #FFF7E9 background, deep maroon #800D35 header bar, accents terracotta #C85F44, sunset orange #F7781D, beige #EAD9C2, olive #76775A. NO logo, NO brand name, NO product name anywhere. Clean modern UI, rounded cards, soft shadows, sans-serif type. No people, no blue or purple.",
   "source": "codex gpt-5.6-sol, Dec 2026"
+ },
+ {
+  "file": "ui-mockups/ui-ten-morning-pilot-scorecard.jpg",
+  "prompt": "Realistic desktop web-app screenshot, 16:9, of a pilot scorecard screen in an app whose logo text reads \"wohlig\" in the top left of a deep maroon #800D35 top bar. Warm ivory #FFF7E9 background. A large title \"Ten mornings\". A row of ten rounded day tiles labelled M1 to M10, most in olive green with a tick, one in orange with an exclamation mark. Below, five summary cards in a row with big numbers: \"0\" false passes, \"10/10\" reports, \"Rehearsed\" recovery, \"-38%\" staff minutes, \"0\" missed cutoffs. A simple bar chart comparing manual versus assisted staff-minutes in maroon and orange bars. Clean modern UI, rounded cards, soft shadows, earthy palette only, no blue, no purple, legible short labels only.",
+  "source": "codex gpt-5.6-sol, Dec 2026, made for the Agentic Broking deck",
+  "tags": [
+   "broking",
+   "chart",
+   "illustrative",
+   "morning",
+   "mornings",
+   "pilot",
+   "scorecard",
+   "ten"
+  ],
+  "category": "ui-mockups",
+  "id": "ui-ten-morning-pilot-scorecard",
+  "width": 1672,
+  "height": 941,
+  "transparent": false,
+  "thumb": "thumbs/ui-mockups__ui-ten-morning-pilot-scorecard.jpg"
  },
  {
   "id": "ui-widget-library",
